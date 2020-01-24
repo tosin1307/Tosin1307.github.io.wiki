@@ -25,11 +25,11 @@
 
 ## Для ознакомления с моделью можно проследовать по ссылке(http://127.0.0.1:2842/fullmodel/index.html?id=3) 
 ## Контекстная диаграмма 
-![](https://github.com/KuzievDjamshid/kuziev.github.io/bl..) 
+![](https://github.com/tosin1307/Tosin1307.github.io/blob/master/vkr/01_A0.png) 
 
 
-## Декомпозиция процесса "Учет позиций в заведении" 
-![](https://github.com/KuzievDjamshid/kuziev.github.io/bl..) 
+## Декомпозиция процесса "Процесс посещения и обучения студента в университете" 
+![](https://github.com/tosin1307/Tosin1307.github.io/blob/master/vkr/01_A0.png) 
 
 
 ## Декомпозиция процесса "Считывание введенных данных" 

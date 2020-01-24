@@ -32,22 +32,23 @@
 ![](https://github.com/tosin1307/Tosin1307.github.io/blob/master/vkr/01_A0.png) 
 
 
-## Декомпозиция процесса "Считывание введенных данных" 
-![](https://github.com/KuzievDjamshid/kuziev.github.io/bl..) 
+## Декомпозиция процесса "Планирование занятий" 
+![](https://github.com/tosin1307/Tosin1307.github.io/blob/master/vkr/03_A1.png) 
 
 
-## Декомпозиция процесса "Внесение данных в БД" 
-![](https://github.com/KuzievDjamshid/kuziev.github.io/bl..) 
+## Декомпозиция процесса "Оповещение студентов" 
+![](https://github.com/tosin1307/Tosin1307.github.io/blob/master/vkr/04_A2.png) 
 
 
-## Декомпозиция процесса "Расчет остатка позиций" 
-![](https://github.com/KuzievDjamshid/kuziev.github.io/bl..) 
+## Декомпозиция процесса "Проведение занятий" 
+![](https://github.com/tosin1307/Tosin1307.github.io/blob/master/vkr/05_A3.png) 
 
-
+## Декомпозиция процесса "Контроль посещений" 
+![](https://github.com/tosin1307/Tosin1307.github.io/blob/master/vkr/08_A4.png)
 
 ## Определение основных средств автоматизации 
 
-**Определение конфигурации технических средств** - Рабочая станция. 
+**Определение конфигурации технических средств** - Сервер . 
 
 **Определение конфигурации программных средств** - Многоуровневые. 
 

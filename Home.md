@@ -56,16 +56,14 @@
 
 
 
-## DFD-декомпозиция процесса "Расчет данных об остатке" 
-![](https://github.com/KuzievDjamshid/kuziev.github.io/bl..) 
+## DFD-декомпозиция процесса "Заполнить журнал" 
+![](https://github.com/tosin1307/Tosin1307.github.io/blob/master/vkr/06_A33.png) 
 
 
-## DFD-декомпозиция процесса "Составление отчета об остатке" 
-![](https://github.com/KuzievDjamshid/kuziev.github.io/bl..) 
+## DFD-декомпозиция процесса "Внести данные" 
+![](https://github.com/tosin1307/Tosin1307.github.io/blob/master/vkr/07_A34.png) 
 
 
-## DFD-декомпозиция процесса "Выдача уведомления об остатке" 
-![](https://github.com/KuzievDjamshid/kuziev.github.io/bl..) 
 
 
 ## Завершение идентификации всех потоков 

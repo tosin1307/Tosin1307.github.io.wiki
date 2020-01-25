@@ -84,9 +84,9 @@
 
 ## Завершение идентификации всех модулей 
 Построение ERD (диаграммы классов без атрибутов) для всех модулей 
-![]() 
+![](https://github.com/tosin1307/Tosin1307.github.io/blob/master/module.jpg) 
 [Загрузка модели и диаграммы классов в репозиторий] 
-() 
+(https://github.com/tosin1307/Tosin1307.github.io/blob/master/module.jpg) 
 
 
 

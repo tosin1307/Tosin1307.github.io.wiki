@@ -69,9 +69,9 @@
 ## Завершение идентификации всех потоков 
 
 Построение ERD (диаграммы классов без атрибутов) для всех потоков 
-![](http://www.plantuml.com/plantuml/png/bLJFJjim73xZfx2u..) 
+![](https://github.com/tosin1307/Tosin1307.github.io/blob/master/vkrUmlPic.jpg) 
 [Загрузка модели и диаграммы классов в репозиторий] 
-(https://github.com/KuzievDjamshid/kuziev.github.io/bl..) 
+(https://github.com/tosin1307/Tosin1307.github.io/blob/master/vkrUmlPic.jpg) 
 
 
 ## Завершение идентификации всех ролей 

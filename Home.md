@@ -87,9 +87,7 @@
 ![](https://github.com/tosin1307/Tosin1307.github.io/blob/master/module.jpg) 
 [Загрузка модели и диаграммы классов в репозиторий] 
 (https://github.com/tosin1307/Tosin1307.github.io/blob/master/module.jpg) 
-
-
-
+ ([Код UML для модулей](https://vk.com/away.php?utf=1&to=http%3A%2F%2Fwww.plantuml.com%2Fplantuml%2Fpng%2FZLFBRjD055rtlcBaVHTvj5Kb5gL8Y4tMRDWOso9M_K1ZMom0oIOf20M1a5WYLdn06iMgSMBd5-xy4VSojaEd3cBXaSwvvvxxyCn559iYJdoFHLTkyD8KfiyjpumY_feTNPhMrGiH9e7zAFH2mPzEtTXXHm-525yfvj932Gf3OJlYR-ejKowJq4uy9-9cn0tu3ZMivGmsK1XD_74IMB4R1ahm4uCLbF8z57l94pEmFKSenG-uaIaiuGPg-Kv-G5rfiDPhSCz5VdaMo3bgKzWYIg665MPNAa9ECeCTegnbkyQ6lMPK5groF4ie4E-GoH1_X5mp6FLtas72DLM6gatXHAFZ4ZziXKvoxvp61vrK6iwq8I_5Dvl9AOAxQN_4GFi7yXELtUzomMN6QI0IG8c2p-IYN6bx52mvV8LlHkivxFE4bLp0hTeqmcxO0hPo8Q__r42gnZboIfDfvpVgzIkWmbbocSevPloI6NbJeBv_6IXaT3EFU_oqD5hqWVth-o4LjG4hTM6wjazwLpid5zHfrux_wz9CJdixtZKML5mr1ciWlueskf_txD3-eA1RWoaRF6zXUVU5JSx_vp_Eg05O8x7TNpUitJxn1s-EZxltV8Tjdp1ZRRWH3tHYg1CZdHWprhWfOZBGy5338msFDNoYuLCDdsdu79_KrBKTxZl-SqT42bYki3od3SJJq8xOXHFOYU_z1W00))
 
 
 ## Определение числовых показателей для цели потенциального проекта автоматизации 

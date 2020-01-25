@@ -80,9 +80,9 @@
 
 
 
-![](http://www.plantuml.com/plantuml/png/RL7DJl9055qpJz6m..) 
+![]() 
 [Загрузка модели и диаграммы классов в репозиторий] 
-(https://github.com/KuzievDjamshid/kuziev.github.io/bl..) 
+() 
 
 
 ## Завершение идентификации всех модулей 
